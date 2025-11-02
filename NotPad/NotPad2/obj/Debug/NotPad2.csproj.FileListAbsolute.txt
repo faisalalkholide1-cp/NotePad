@@ -1,0 +1,21 @@
+D:\projectC#\NotPad2\NotPad2\bin\Debug\NotPad2.exe.config
+D:\projectC#\NotPad2\NotPad2\bin\Debug\NotPad2.exe
+D:\projectC#\NotPad2\NotPad2\bin\Debug\NotPad2.pdb
+D:\projectC#\NotPad2\NotPad2\obj\Debug\NotPad2.csprojResolveAssemblyReference.cache
+D:\projectC#\NotPad2\NotPad2\obj\Debug\NotPad2.Form1.resources
+D:\projectC#\NotPad2\NotPad2\obj\Debug\NotPad2.Properties.Resources.resources
+D:\projectC#\NotPad2\NotPad2\obj\Debug\NotPad2.csproj.GenerateResource.Cache
+D:\projectC#\NotPad2\NotPad2\obj\Debug\NotPad2.exe
+D:\projectC#\NotPad2\NotPad2\obj\Debug\NotPad2.pdb
+D:\سنة ثالث2\تطبيقات c# & نهائي\فيصل عبدالوهاب الخليدي\NotPad2\NotPad2\bin\Debug\NotPad2.exe.config
+D:\سنة ثالث2\تطبيقات c# & نهائي\فيصل عبدالوهاب الخليدي\NotPad2\NotPad2\obj\Debug\NotPad2.exe
+D:\سنة ثالث2\تطبيقات c# & نهائي\فيصل عبدالوهاب الخليدي\NotPad2\NotPad2\obj\Debug\NotPad2.pdb
+D:\سنة ثالث2\تطبيقات c# & نهائي\فيصل عبدالوهاب الخليدي\NotPad2\NotPad2\bin\Debug\NotPad2.exe
+D:\سنة ثالث2\تطبيقات c# & نهائي\فيصل عبدالوهاب الخليدي\NotPad2\NotPad2\bin\Debug\NotPad2.pdb
+D:\سنة ثالث2\تطبيقات c# & نهائي\فيصل عبدالوهاب الخليدي\NotPad2\NotPad2\obj\Debug\NotPad2.csprojResolveAssemblyReference.cache
+D:\سنة ثالث2\تطبيقات c# & نهائي\فيصل عبدالوهاب الخليدي\NotPad2\NotPad2\obj\Debug\NotPad2.Form1.resources
+D:\سنة ثالث2\تطبيقات c# & نهائي\فيصل عبدالوهاب الخليدي\NotPad2\NotPad2\obj\Debug\NotPad2.Properties.Resources.resources
+D:\سنة ثالث2\تطبيقات c# & نهائي\فيصل عبدالوهاب الخليدي\NotPad2\NotPad2\obj\Debug\NotPad2.csproj.GenerateResource.Cache
+D:\مشاريع سوف يتم رفعها على جيت هب\NotPad\NotPad2\bin\Debug\NotPad2.exe.config
+D:\مشاريع سوف يتم رفعها على جيت هب\NotPad\NotPad2\obj\Debug\NotPad2.exe
+D:\مشاريع سوف يتم رفعها على جيت هب\NotPad\NotPad2\obj\Debug\NotPad2.pdb
